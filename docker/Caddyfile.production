@@ -1,0 +1,23 @@
+txmetr.ru {
+	encode zstd gzip
+	reverse_proxy app:8000
+
+	header {
+		-Server
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		Permissions-Policy "camera=(), microphone=(), geolocation=(self)"
+	}
+}
+
+test.txmetr.ru {
+	encode zstd gzip
+	reverse_proxy nginx:80
+
+	header {
+		-Server
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		Permissions-Policy "camera=(), microphone=(), geolocation=(self)"
+	}
+}

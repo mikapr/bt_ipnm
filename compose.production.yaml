@@ -1,0 +1,15 @@
+services:
+  app:
+    environment:
+      APP_URL: https://test.txmetr.ru
+      BOOKING_WEBHOOK_URL: http://nginx/api/webhooks/mock
+
+  nginx:
+    ports: !reset []
+    networks:
+      - default
+      - txmetr_default
+
+networks:
+  txmetr_default:
+    external: true

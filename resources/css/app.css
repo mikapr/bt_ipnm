@@ -1,0 +1,22 @@
+body { background: #f5f7fa; color: #252b33; }
+.navbar-brand { font-weight: 700; letter-spacing: -.5px; }
+.card { border: 0; border-radius: 14px; box-shadow: 0 3px 18px rgba(35, 45, 60, .05); }
+.form-control, .form-select, .btn { border-radius: 9px; }
+.btn-primary { background: #64748b; border-color: #64748b; }
+.btn-primary:hover, .btn-primary:focus { background: #475569; border-color: #475569; }
+.calendar-layout { display: grid; grid-template-columns: 1fr 1.15fr 1.15fr; min-height: 650px; }
+.calendar-layout > section { padding: 42px 34px; }
+.calendar-layout > section + section { border-left: 1px solid #e5e7eb; }
+.calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; text-align: center; }
+.calendar-grid .weekday { color: #98a2b3; padding: 10px 0; font-size: 14px; }
+.day-button { border: 0; background: transparent; width: 100%; aspect-ratio: 1; border-radius: 7px; }
+.day-button.available { background: #eff8cf; color: #252b33; }
+.day-button.selected { background: #9dcc3f; color: white; }
+.day-button:disabled { color: #c3c8ce; }
+.slot-button { width: 100%; padding: 20px; text-align: center; background: white; border: 1px solid #dfe3e8; border-radius: 9px; margin-bottom: 14px; }
+.slot-button:hover { border-color: #9dcc3f; background: #fbfff2; }
+.avatar { width: 88px; height: 88px; background: #edf0f3; color: #64748b; border-radius: 50%; display: grid; place-items: center; font-size: 32px; margin: 30px auto; }
+.work-day { display: grid; grid-template-columns: 120px 1fr 1fr; gap: 12px; align-items: center; margin-bottom: 10px; }
+.appointment-card { border-left: 4px solid #9dcc3f !important; }
+@media (max-width: 991px) { .calendar-layout { grid-template-columns: 1fr; } .calendar-layout > section + section { border-left: 0; border-top: 1px solid #e5e7eb; } }
+@media (max-width: 575px) { .calendar-layout > section { padding: 26px 18px; } .work-day { grid-template-columns: 90px 1fr 1fr; } }
